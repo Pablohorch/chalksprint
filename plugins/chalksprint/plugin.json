@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "chalksprint",
+  "version": "2.0.0",
+  "description": "Explain ideas visually on a live whiteboard inside Codex or in a browser.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "ChalkSprint",
+        "shortDescription": "Live diagrams, notes and code",
+        "brandColor": "#6144D9",
+        "defaultPrompt": [
+          "Use ChalkSprint to explain how a cache works, one drawing at a time.",
+          "Abre ChalkSprint en el panel y explica cómo funciona una caché."
+        ]
+      }
+    }
+  }
+}

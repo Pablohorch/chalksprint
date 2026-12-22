@@ -61,7 +61,7 @@ const server = createServer(async (req, res) => {
     )
       return reply({ error: 'Invalid origin' }, 403);
     if (req.method === 'GET') {
-      if (path === '/health') return reply({ app: 'pizarra-mcp', version });
+      if (path === '/health') return reply({ app: 'chalksprint', version });
       if (files.has(path)) {
         const [file, mime] = files.get(path);
         const asset = readFileSync(new URL('../assets/' + file, import.meta.url));
@@ -89,7 +89,7 @@ const server = createServer(async (req, res) => {
         return;
       }
     }
-    if (req.method === 'POST' && h['x-pizarra'] === '1') {
+    if (req.method === 'POST' && h['x-chalksprint'] === '1') {
       if (path === '/ack') {
         board.ack(await body(req, 16384));
         return reply({ ok: true });

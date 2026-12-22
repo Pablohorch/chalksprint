@@ -1,5 +1,12 @@
 {
-  "name":"pizarra-tools",
-  "interface":{"displayName":"Pizarra"},
-  "plugins":[{"name":"pizarra","source":{"source":"local","path":"./plugins/pizarra"},"policy":{"installation":"AVAILABLE","authentication":"ON_INSTALL"},"category":"Productivity"}]
+  "name": "chalksprint-tools",
+  "interface": { "displayName": "ChalkSprint" },
+  "plugins": [
+    {
+      "name": "chalksprint",
+      "source": { "source": "local", "path": "./plugins/chalksprint" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
 }

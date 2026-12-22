@@ -1,17 +1,17 @@
 {
-  "name": "pizarra-tools",
+  "name": "chalksprint-tools",
   "owner": {
     "name": "Pablohorch"
   },
   "plugins": [
     {
-      "name": "pizarra",
-      "source": "./plugins/pizarra",
+      "name": "chalksprint",
+      "source": "./plugins/chalksprint",
       "description": "Draw explanations in a live whiteboard using a local MCP server.",
-      "version": "1.0.0"
+      "version": "2.0.0"
     }
   ],
   "metadata": {
-    "description": "Local visual explanations with Pizarra"
+    "description": "Local visual explanations with ChalkSprint"
   }
 }

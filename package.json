@@ -1,6 +1,6 @@
 {
-  "name": "pizarra-mcp",
-  "version": "1.0.0",
+  "name": "chalksprint",
+  "version": "2.0.0",
   "description": "A live local whiteboard for Codex and Claude Code. Explain ideas with diagrams, notes and code.",
   "license": "MIT",
   "type": "module",
@@ -8,19 +8,19 @@
     "node": ">=22"
   },
   "bin": {
-    "pizarra-mcp": "./bin/pizarra.mjs"
+    "chalksprint": "./bin/chalksprint.mjs"
   },
   "files": [
     "bin/",
-    "plugins/pizarra/assets/",
-    "plugins/pizarra/src/",
-    "plugins/pizarra/skills/",
-    "plugins/pizarra/plugin.json",
+    "plugins/chalksprint/assets/",
+    "plugins/chalksprint/src/",
+    "plugins/chalksprint/skills/",
+    "plugins/chalksprint/plugin.json",
     "README.es.md"
   ],
   "scripts": {
     "test": "node --test test/*.test.mjs",
-    "start": "node bin/pizarra.mjs open"
+    "start": "node bin/chalksprint.mjs open"
   },
   "keywords": [
     "mcp",
@@ -28,7 +28,7 @@
     "claude-code",
     "whiteboard",
     "diagrams",
-    "pizarra",
+    "chalksprint",
     "teaching"
   ],
   "author": {
@@ -36,6 +36,6 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Pablohorch/pizarra-mcp.git"
+    "url": "git+https://github.com/Pablohorch/chalksprint.git"
   }
 }

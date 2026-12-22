@@ -11,16 +11,16 @@ import { fileURLToPath } from 'node:url';
 import { setTimeout as delay } from 'node:timers/promises';
 
 test('MCP stdio + independent viewer and private controls', { timeout: 20000 }, async (t) => {
-  const dir = mkdtempSync(join(tmpdir(), 'pizarra-interop-'));
+  const dir = mkdtempSync(join(tmpdir(), 'chalksprint-interop-'));
   const sock = createServer().listen(0, '127.0.0.1');
   await once(sock, 'listening');
   const port = sock.address().port;
   await new Promise((resolve) => sock.close(resolve));
-  process.env.PIZARRA_HOME = dir;
-  process.env.PIZARRA_PORT = String(port);
-  process.env.PIZARRA_HEADLESS = '1';
-  const client = await import('../plugins/pizarra/src/client.mjs');
-  const cli = fileURLToPath(new URL('../bin/pizarra.mjs', import.meta.url));
+  process.env.CHALKSPRINT_HOME = dir;
+  process.env.CHALKSPRINT_PORT = String(port);
+  process.env.CHALKSPRINT_HEADLESS = '1';
+  const client = await import('../plugins/chalksprint/src/client.mjs');
+  const cli = fileURLToPath(new URL('../bin/chalksprint.mjs', import.meta.url));
   const child = spawn(process.execPath, [cli, 'mcp'], { stdio: ['pipe', 'pipe', 'inherit'] });
   const messages = createInterface({ input: child.stdout })[Symbol.asyncIterator]();
   t.after(async () => {
@@ -63,7 +63,7 @@ test('MCP stdio + independent viewer and private controls', { timeout: 20000 }, 
   const post = (path, payload, headers = {}) =>
     fetch(base + path, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json', 'X-Pizarra': '1', ...headers },
+      headers: { 'Content-Type': 'application/json', 'X-ChalkSprint': '1', ...headers },
       body: JSON.stringify(payload),
     });
   assert.equal((await post('/apply', { op: 'demo' })).status, 403);

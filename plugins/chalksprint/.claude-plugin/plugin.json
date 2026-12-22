@@ -1,9 +1,9 @@
 {
-  "name": "pizarra",
+  "name": "chalksprint",
   "description": "Explain ideas on a live local whiteboard with diagrams, notes and code.",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "mcpServers": {
-    "pizarra": {
+    "chalksprint": {
       "command": "node",
       "args": [
         "${CLAUDE_PLUGIN_ROOT}/src/mcp.mjs"
@@ -14,5 +14,5 @@
     "name": "Pablohorch"
   },
   "license": "MIT",
-  "repository": "https://github.com/Pablohorch/pizarra-mcp"
+  "repository": "https://github.com/Pablohorch/chalksprint"
 }

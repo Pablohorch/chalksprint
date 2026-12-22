@@ -3,11 +3,11 @@ import assert from 'node:assert/strict';
 import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { Board } from '../plugins/pizarra/src/board.mjs';
-import { demo, validateDoc } from '../plugins/pizarra/src/scene.mjs';
+import { Board } from '../plugins/chalksprint/src/board.mjs';
+import { demo, validateDoc } from '../plugins/chalksprint/src/scene.mjs';
 
 function fixture(t) {
-  const dir = mkdtempSync(join(tmpdir(), 'pizarra-test-'));
+  const dir = mkdtempSync(join(tmpdir(), 'chalksprint-test-'));
   t.after(() => rmSync(dir, { recursive: true, force: true }));
   const b = new Board(join(dir, 'session.json'));
   const edit = (...acciones) => b.apply({ op: 'directo', acciones });

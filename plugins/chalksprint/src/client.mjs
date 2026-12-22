@@ -13,7 +13,7 @@ export async function request(path, data) {
   if (payload) {
     headers['content-type'] = 'application/json';
     headers['content-length'] = Buffer.byteLength(payload);
-    headers['X-Pizarra'] = '1';
+    headers['X-ChalkSprint'] = '1';
     headers.authorization = 'Bearer ' + readFileSync(keyPath, 'utf8');
   }
   return new Promise((resolve, reject) => {
@@ -42,7 +42,7 @@ export async function request(path, data) {
           try {
             const reply = JSON.parse(Buffer.concat(chunks).toString());
             if (res.statusCode !== 200)
-              throw Object.assign(Error(reply.error || 'Pizarra request failed'), {
+              throw Object.assign(Error(reply.error || 'ChalkSprint request failed'), {
                 detail: reply,
               });
             resolve(reply);
@@ -60,10 +60,10 @@ export async function request(path, data) {
 export async function running(retry = true) {
   try {
     const h = await request('/health');
-    check(h.app === 'pizarra-mcp', 'Another service is using ' + url);
+    check(h.app === 'chalksprint', 'Another service is using ' + url);
     check(
       h.version === version,
-      'A different Pizarra version is running. Stop it before upgrading.'
+      'A different ChalkSprint version is running. Stop it before upgrading.'
     );
     return true;
   } catch (e) {
@@ -93,7 +93,7 @@ export async function ensure() {
     if (problem) throw problem;
     if (i > 10 && proc.exitCode !== null) break;
   }
-  throw Error('Cannot start the local server. Run pizarra-mcp serve for diagnostics.');
+  throw Error('Cannot start the local server. Run chalksprint serve for diagnostics.');
 }
 function launchBrowser() {
   const [cmd, args] =
@@ -162,6 +162,7 @@ export async function apply(args = {}) {
   if (
     rev === state.rev &&
     visor !== 'panel' &&
+    process.env.CHALKSPRINT_HEADLESS !== '1' &&
     process.env.PIZARRA_HEADLESS !== '1' &&
     (!state.connected ||
       (abrir && visor === 'browser') ||

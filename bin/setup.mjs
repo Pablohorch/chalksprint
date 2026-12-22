@@ -11,9 +11,9 @@ import {
 } from 'node:fs';
 import { join, delimiter, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { home, version } from '../plugins/pizarra/src/config.mjs';
+import { home, version } from '../plugins/chalksprint/src/config.mjs';
 
-const source = fileURLToPath(new URL('../plugins/pizarra/', import.meta.url));
+const source = fileURLToPath(new URL('../plugins/chalksprint/', import.meta.url));
 const dir = join(home, 'versions', version);
 const entry = join(dir, 'src', 'mcp.mjs');
 
@@ -51,7 +51,7 @@ function locate(host) {
 function stage() {
   if (existsSync(entry)) return;
   mkdirSync(dirname(dir), { recursive: true, mode: 0o700 });
-  const tmp = mkdtempSync(join(dirname(dir), '.pizarra-'));
+  const tmp = mkdtempSync(join(dirname(dir), '.chalksprint-'));
   try {
     for (const part of ['src', 'assets', 'plugin.json']) {
       cpSync(join(source, part), join(tmp, part), { recursive: true, errorOnExist: true });
@@ -77,11 +77,11 @@ export async function configure(action, host) {
     return { ok: p.status === 0, out: p.stdout.trim(), error: p.stderr.trim() };
   }
   function registration() {
-    const r = run(['mcp', 'get', 'pizarra', ...(cx ? ['--json'] : [])]);
+    const r = run(['mcp', 'get', 'chalksprint', ...(cx ? ['--json'] : [])]);
     if (!r.ok) {
       if (/no mcp server named/i.test(r.error + ' ' + r.out)) return 'missing';
       throw Error(
-        'Could not inspect ' + host + ' MCP settings. Check ' + host + ' mcp get pizarra.'
+        'Could not inspect ' + host + ' MCP settings. Check ' + host + ' mcp get chalksprint.'
       );
     }
     if (cx) {
@@ -104,9 +104,9 @@ export async function configure(action, host) {
       } catch {}
       if (
         Array.isArray(list) &&
-        list.some((p) => (p.id || p.pluginId) === 'pizarra@pizarra-tools' && p.enabled)
+        list.some((p) => (p.id || p.pluginId) === 'chalksprint@chalksprint-tools' && p.enabled)
       ) {
-        console.log('The Pizarra plugin is already enabled. No settings changed.');
+        console.log('The ChalkSprint plugin is already enabled. No settings changed.');
         return;
       }
     }
@@ -114,16 +114,16 @@ export async function configure(action, host) {
   const state = registration();
   if (state === 'other')
     throw Error(
-      'Another pizarra registration exists. It was left untouched. Inspect it with ' +
+      'Another chalksprint registration exists. It was left untouched. Inspect it with ' +
         host +
-        ' mcp get pizarra.'
+        ' mcp get chalksprint.'
     );
   if (action === 'uninstall') {
     if (state === 'missing') {
-      console.log('No pizarra registration.');
+      console.log('No chalksprint registration.');
       return;
     }
-    const removed = run(['mcp', 'remove', 'pizarra', ...(cx ? [] : ['--scope', 'user'])]);
+    const removed = run(['mcp', 'remove', 'chalksprint', ...(cx ? [] : ['--scope', 'user'])]);
     if (!removed.ok || registration() !== 'missing') throw Error('Could not verify removal.');
     console.log(
       'Removed the ' + host + ' registration. Local lessons and versioned files were kept.'
@@ -136,18 +136,18 @@ export async function configure(action, host) {
       'mcp',
       'add',
       ...(cx ? [] : ['--scope', 'user', '--transport', 'stdio']),
-      'pizarra',
+      'chalksprint',
       '--',
       process.execPath,
       entry,
     ]);
-    if (!add.ok) throw Error('Registration failed. Check ' + host + ' mcp get pizarra.');
+    if (!add.ok) throw Error('Registration failed. Check ' + host + ' mcp get chalksprint.');
   }
   if (registration() !== 'ours') throw Error('Registration could not be verified.');
-  console.log('Pizarra ' + version + ' is registered for ' + host + '. Open a new local chat.');
+  console.log('ChalkSprint ' + version + ' is registered for ' + host + '. Open a new local chat.');
   console.log(
     cx
-      ? 'Try: Use Pizarra in the built-in browser to explain a cache.'
-      : 'Try: Use Pizarra to explain a cache.'
+      ? 'Try: Use ChalkSprint in the built-in browser to explain a cache.'
+      : 'Try: Use ChalkSprint to explain a cache.'
   );
 }

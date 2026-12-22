@@ -553,8 +553,8 @@ function projectFlow(items) {
 }
 export function render(root, scene, previous, frame) {
   if (frame.small && scene.responsiveFlow) scene = { ...scene, items: projectFlow(scene.items) };
-  const name = scene.title || scene.label || 'Pizarra inteligente';
-  const pageTitle = name === 'Pizarra inteligente' ? name : name + ' · Pizarra inteligente';
+  const name = scene.title || scene.label || 'ChalkSprint';
+  const pageTitle = name === 'ChalkSprint' ? name : name + ' · ChalkSprint';
   if (document.title !== pageTitle) document.title = pageTitle;
   root.parentNode.setAttribute('aria-label', name);
   const all = new Map(scene.items.map((o) => [o.id, o]));

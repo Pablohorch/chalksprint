@@ -56,7 +56,7 @@ document.addEventListener('focusin', (e) => {
 async function post(path, payload, keepalive = false) {
   const res = await fetch(path, {
     method: 'POST',
-    headers: { 'Content-Type': 'application/json', 'X-Pizarra': '1' },
+    headers: { 'Content-Type': 'application/json', 'X-ChalkSprint': '1' },
     body: JSON.stringify(payload),
     keepalive,
   });
