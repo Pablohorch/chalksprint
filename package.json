@@ -1,0 +1,41 @@
+{
+  "name": "pizarra-mcp",
+  "version": "1.0.0",
+  "description": "A live local whiteboard for Codex and Claude Code. Explain ideas with diagrams, notes and code.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "pizarra-mcp": "./bin/pizarra.mjs"
+  },
+  "files": [
+    "bin/",
+    "plugins/pizarra/assets/",
+    "plugins/pizarra/src/",
+    "plugins/pizarra/skills/",
+    "plugins/pizarra/plugin.json",
+    "README.es.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "start": "node bin/pizarra.mjs open"
+  },
+  "keywords": [
+    "mcp",
+    "codex",
+    "claude-code",
+    "whiteboard",
+    "diagrams",
+    "pizarra",
+    "teaching"
+  ],
+  "author": {
+    "name": "Pablohorch"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Pablohorch/pizarra-mcp.git"
+  }
+}

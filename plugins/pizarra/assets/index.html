@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Pizarra inteligente</title>
+  <link rel="icon" href="/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <main>
+    <div id="surface">
+      <svg id="board" viewBox="0 0 1200 650" xmlns="http://www.w3.org/2000/svg" aria-label="Lienzo en directo" role="img"><g id="scene"></g></svg>
+    </div>
+    <div id="dock">
+      <button id="toggle" data-icon="more" title="Mostrar controles" aria-controls="panel" aria-expanded="false"></button>
+      <nav id="panel" hidden aria-label="Controles de la presentación">
+        <div id="subject"></div>
+        <div class="row">
+          <button id="prev" data-icon="left" title="Paso anterior (←)" disabled></button>
+          <button id="steps" title="Ver todos los pasos" aria-controls="contents" aria-expanded="false" disabled><span id="counter"></span><span id="label"></span></button>
+          <button id="next" data-icon="right" title="Siguiente paso (→)" disabled></button>
+          <button id="play" data-icon="play" title="Reproducir pasos" disabled></button>
+        </div>
+        <div id="contents" hidden></div>
+        <div class="row secondary">
+          <button id="less" data-icon="minus" title="Alejar (−)"></button>
+          <button id="scale" title="Centrar todo (0)">100%</button>
+          <button id="more" data-icon="plus" title="Acercar (+)"></button>
+          <button id="fit" data-icon="fit" title="Centrar todo (0)"></button>
+          <button id="expand" data-icon="expand" title="Pantalla completa (F)"></button>
+        </div>
+        <div id="status" role="status">Conectando</div>
+      </nav>
+    </div>
+    <div id="announcement" class="sr" role="status"></div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,1042 @@
+{
+  "pages": [
+    {
+      "label": "Las dos rutas",
+      "title": "¿Qué ruta te lleva antes al café?",
+      "subtitle": "Desde casa puedes pasar por el parque o por el puente. Suma los minutos de cada camino.",
+      "items": [
+        {
+          "id": "casa",
+          "type": "icon",
+          "icon": "casa",
+          "x": 58,
+          "y": 286.0,
+          "w": 120,
+          "label": "Casa",
+          "size": 23,
+          "opacity": 1
+        },
+        {
+          "id": "parque",
+          "type": "icon",
+          "icon": "parque",
+          "x": 326,
+          "y": 152.0,
+          "w": 116,
+          "label": "Parque",
+          "size": 23,
+          "opacity": 1
+        },
+        {
+          "id": "puente",
+          "type": "icon",
+          "icon": "puente",
+          "x": 326,
+          "y": 436.0,
+          "w": 116,
+          "label": "Puente",
+          "size": 23,
+          "opacity": 1
+        },
+        {
+          "id": "cafe",
+          "type": "icon",
+          "icon": "cafe",
+          "x": 588,
+          "y": 286.0,
+          "w": 120,
+          "label": "Café",
+          "size": 23,
+          "opacity": 1
+        },
+        {
+          "id": "casa-parque",
+          "type": "edge",
+          "from": "casa",
+          "to": "parque",
+          "label": "4 min",
+          "color": "#078773",
+          "width": 4.5,
+          "dash": false,
+          "bend": -76,
+          "opacity": 1,
+          "size": 21
+        },
+        {
+          "id": "parque-cafe",
+          "type": "edge",
+          "from": "parque",
+          "to": "cafe",
+          "label": "5 min",
+          "color": "#078773",
+          "width": 4.5,
+          "dash": false,
+          "bend": -76,
+          "opacity": 1,
+          "size": 21
+        },
+        {
+          "id": "casa-puente",
+          "type": "edge",
+          "from": "casa",
+          "to": "puente",
+          "label": "2 min",
+          "color": "#6244df",
+          "width": 4.5,
+          "dash": false,
+          "bend": 76,
+          "opacity": 1,
+          "size": 21
+        },
+        {
+          "id": "puente-cafe",
+          "type": "edge",
+          "from": "puente",
+          "to": "cafe",
+          "label": "3 min",
+          "color": "#6244df",
+          "width": 4.5,
+          "dash": false,
+          "bend": 76,
+          "opacity": 1,
+          "size": 21
+        },
+        {
+          "id": "separador",
+          "type": "line",
+          "x": 760,
+          "y": 175,
+          "x2": 760,
+          "y2": 565,
+          "color": "#dcddeb",
+          "width": 2,
+          "dash": true,
+          "wideOnly": true
+        },
+        {
+          "id": "marca-parque",
+          "type": "ellipse",
+          "x": 818,
+          "y": 199,
+          "w": 13,
+          "h": 13,
+          "color": "#078773",
+          "fill": "#078773",
+          "width": 1
+        },
+        {
+          "id": "titulo-parque",
+          "type": "text",
+          "x": 844,
+          "y": 190,
+          "text": "Por el parque",
+          "size": 23,
+          "weight": 630,
+          "color": "#078773"
+        },
+        {
+          "id": "suma-parque",
+          "type": "text",
+          "x": 842,
+          "y": 229,
+          "text": "4 + 5 = 9 min",
+          "size": 36,
+          "weight": 660,
+          "color": "#252641"
+        },
+        {
+          "id": "marca-puente",
+          "type": "ellipse",
+          "x": 818,
+          "y": 331,
+          "w": 13,
+          "h": 13,
+          "color": "#6244df",
+          "fill": "#6244df",
+          "width": 1
+        },
+        {
+          "id": "titulo-puente",
+          "type": "text",
+          "x": 844,
+          "y": 322,
+          "text": "Por el puente",
+          "size": 23,
+          "weight": 630,
+          "color": "#6244df"
+        },
+        {
+          "id": "suma-puente",
+          "type": "text",
+          "x": 842,
+          "y": 361,
+          "text": "2 + 3 =  5 min",
+          "size": 36,
+          "weight": 660,
+          "color": "#252641",
+          "ring": "5 min"
+        },
+        {
+          "id": "conclusion",
+          "type": "note",
+          "text": "Por el puente llegas\n4 minutos antes.",
+          "x": 820,
+          "y": 466,
+          "w": 325,
+          "h": 102,
+          "size": 22,
+          "font": "hand",
+          "rotate": -2,
+          "weight": 550
+        }
+      ],
+      "compact": {
+        "h": 920,
+        "zones": [
+          [
+            772,
+            130,
+            428,
+            310,
+            -764,
+            465
+          ],
+          [
+            772,
+            440,
+            428,
+            210,
+            -430,
+            245
+          ]
+        ]
+      }
+    },
+    {
+      "label": "Por el parque",
+      "title": "¿Qué ruta te lleva antes al café?",
+      "subtitle": "Tardas 4 minutos hasta el parque y otros 5 desde allí hasta el café.",
+      "items": [
+        {
+          "id": "casa",
+          "type": "icon",
+          "icon": "casa",
+          "x": 58,
+          "y": 286.0,
+          "w": 120,
+          "label": "Casa",
+          "size": 23,
+          "opacity": 1
+        },
+        {
+          "id": "parque",
+          "type": "icon",
+          "icon": "parque",
+          "x": 326,
+          "y": 152.0,
+          "w": 116,
+          "label": "Parque",
+          "size": 23,
+          "opacity": 1
+        },
+        {
+          "id": "puente",
+          "type": "icon",
+          "icon": "puente",
+          "x": 326,
+          "y": 436.0,
+          "w": 116,
+          "label": "Puente",
+          "size": 23,
+          "opacity": 0.39
+        },
+        {
+          "id": "cafe",
+          "type": "icon",
+          "icon": "cafe",
+          "x": 588,
+          "y": 286.0,
+          "w": 120,
+          "label": "Café",
+          "size": 23,
+          "opacity": 1
+        },
+        {
+          "id": "casa-parque",
+          "type": "edge",
+          "from": "casa",
+          "to": "parque",
+          "label": "4 min",
+          "color": "#078773",
+          "width": 4.5,
+          "dash": false,
+          "bend": -76,
+          "opacity": 1,
+          "size": 21
+        },
+        {
+          "id": "parque-cafe",
+          "type": "edge",
+          "from": "parque",
+          "to": "cafe",
+          "label": "5 min",
+          "color": "#078773",
+          "width": 4.5,
+          "dash": false,
+          "bend": -76,
+          "opacity": 1,
+          "size": 21
+        },
+        {
+          "id": "casa-puente",
+          "type": "edge",
+          "from": "casa",
+          "to": "puente",
+          "label": "2 min",
+          "color": "#8a8fa8",
+          "width": 3.2,
+          "dash": true,
+          "bend": 76,
+          "opacity": 0.63,
+          "size": 21
+        },
+        {
+          "id": "puente-cafe",
+          "type": "edge",
+          "from": "puente",
+          "to": "cafe",
+          "label": "3 min",
+          "color": "#8a8fa8",
+          "width": 3.2,
+          "dash": true,
+          "bend": 76,
+          "opacity": 0.63,
+          "size": 21
+        },
+        {
+          "id": "separador",
+          "type": "line",
+          "x": 760,
+          "y": 175,
+          "x2": 760,
+          "y2": 565,
+          "color": "#dcddeb",
+          "width": 2,
+          "dash": true,
+          "wideOnly": true
+        },
+        {
+          "id": "marca-parque",
+          "type": "ellipse",
+          "x": 818,
+          "y": 199,
+          "w": 13,
+          "h": 13,
+          "color": "#078773",
+          "fill": "#078773",
+          "width": 1
+        },
+        {
+          "id": "titulo-parque",
+          "type": "text",
+          "x": 844,
+          "y": 190,
+          "text": "Por el parque",
+          "size": 23,
+          "weight": 630,
+          "color": "#078773"
+        },
+        {
+          "id": "suma-parque",
+          "type": "text",
+          "x": 842,
+          "y": 229,
+          "text": "4 + 5 = 9 min",
+          "size": 36,
+          "weight": 660,
+          "color": "#252641"
+        },
+        {
+          "id": "marca-puente",
+          "type": "ellipse",
+          "x": 818,
+          "y": 331,
+          "w": 13,
+          "h": 13,
+          "color": "#bec0cd",
+          "fill": "#bec0cd",
+          "width": 1
+        },
+        {
+          "id": "titulo-puente",
+          "type": "text",
+          "x": 844,
+          "y": 322,
+          "text": "Por el puente",
+          "size": 23,
+          "weight": 630,
+          "color": "#626681"
+        },
+        {
+          "id": "suma-puente",
+          "type": "text",
+          "x": 842,
+          "y": 361,
+          "text": "2 + 3 = 5 min",
+          "size": 36,
+          "weight": 660,
+          "color": "#9699af"
+        },
+        {
+          "id": "subrayado",
+          "type": "path",
+          "d": "M 842 280 Q 960 272 1091 280",
+          "color": "#078773",
+          "width": 4
+        },
+        {
+          "id": "conclusion",
+          "type": "note",
+          "text": "En el parque has hecho\nsolo el primer tramo.",
+          "x": 820,
+          "y": 466,
+          "w": 325,
+          "h": 102,
+          "size": 22,
+          "font": "hand",
+          "rotate": -2,
+          "fill": "#dff6ec",
+          "stroke": "#bcebd7"
+        }
+      ],
+      "compact": {
+        "h": 920,
+        "zones": [
+          [
+            772,
+            130,
+            428,
+            310,
+            -764,
+            465
+          ],
+          [
+            772,
+            440,
+            428,
+            210,
+            -430,
+            245
+          ]
+        ]
+      }
+    },
+    {
+      "label": "Por el puente",
+      "title": "¿Qué ruta te lleva antes al café?",
+      "subtitle": "El primer tramo se acorta 2 minutos y el segundo también. En total ahorras 4.",
+      "items": [
+        {
+          "id": "casa",
+          "type": "icon",
+          "icon": "casa",
+          "x": 58,
+          "y": 286.0,
+          "w": 120,
+          "label": "Casa",
+          "size": 23,
+          "opacity": 1
+        },
+        {
+          "id": "parque",
+          "type": "icon",
+          "icon": "parque",
+          "x": 326,
+          "y": 152.0,
+          "w": 116,
+          "label": "Parque",
+          "size": 23,
+          "opacity": 0.39
+        },
+        {
+          "id": "puente",
+          "type": "icon",
+          "icon": "puente",
+          "x": 326,
+          "y": 436.0,
+          "w": 116,
+          "label": "Puente",
+          "size": 23,
+          "opacity": 1
+        },
+        {
+          "id": "cafe",
+          "type": "icon",
+          "icon": "cafe",
+          "x": 588,
+          "y": 286.0,
+          "w": 120,
+          "label": "Café",
+          "size": 23,
+          "opacity": 1
+        },
+        {
+          "id": "casa-parque",
+          "type": "edge",
+          "from": "casa",
+          "to": "parque",
+          "label": "4 min",
+          "color": "#8a8fa8",
+          "width": 3.2,
+          "dash": true,
+          "bend": -76,
+          "opacity": 0.63,
+          "size": 21
+        },
+        {
+          "id": "parque-cafe",
+          "type": "edge",
+          "from": "parque",
+          "to": "cafe",
+          "label": "5 min",
+          "color": "#8a8fa8",
+          "width": 3.2,
+          "dash": true,
+          "bend": -76,
+          "opacity": 0.63,
+          "size": 21
+        },
+        {
+          "id": "casa-puente",
+          "type": "edge",
+          "from": "casa",
+          "to": "puente",
+          "label": "2 min",
+          "color": "#6244df",
+          "width": 4.5,
+          "dash": false,
+          "bend": 76,
+          "opacity": 1,
+          "size": 21
+        },
+        {
+          "id": "puente-cafe",
+          "type": "edge",
+          "from": "puente",
+          "to": "cafe",
+          "label": "3 min",
+          "color": "#6244df",
+          "width": 4.5,
+          "dash": false,
+          "bend": 76,
+          "opacity": 1,
+          "size": 21
+        },
+        {
+          "id": "separador",
+          "type": "line",
+          "x": 760,
+          "y": 175,
+          "x2": 760,
+          "y2": 565,
+          "color": "#dcddeb",
+          "width": 2,
+          "dash": true,
+          "wideOnly": true
+        },
+        {
+          "id": "marca-parque",
+          "type": "ellipse",
+          "x": 818,
+          "y": 199,
+          "w": 13,
+          "h": 13,
+          "color": "#bec0cd",
+          "fill": "#bec0cd",
+          "width": 1
+        },
+        {
+          "id": "titulo-parque",
+          "type": "text",
+          "x": 844,
+          "y": 190,
+          "text": "Por el parque",
+          "size": 23,
+          "weight": 630,
+          "color": "#626681"
+        },
+        {
+          "id": "suma-parque",
+          "type": "text",
+          "x": 842,
+          "y": 229,
+          "text": "4 + 5 = 9 min",
+          "size": 36,
+          "weight": 660,
+          "color": "#9699af"
+        },
+        {
+          "id": "marca-puente",
+          "type": "ellipse",
+          "x": 818,
+          "y": 331,
+          "w": 13,
+          "h": 13,
+          "color": "#6244df",
+          "fill": "#6244df",
+          "width": 1
+        },
+        {
+          "id": "titulo-puente",
+          "type": "text",
+          "x": 844,
+          "y": 322,
+          "text": "Por el puente",
+          "size": 23,
+          "weight": 630,
+          "color": "#6244df"
+        },
+        {
+          "id": "suma-puente",
+          "type": "text",
+          "x": 842,
+          "y": 361,
+          "text": "2 + 3 = 5 min",
+          "size": 36,
+          "weight": 660,
+          "color": "#252641"
+        },
+        {
+          "id": "subrayado",
+          "type": "path",
+          "d": "M 847 413 Q 951 404 1090 410",
+          "color": "#6244df",
+          "width": 4
+        },
+        {
+          "id": "conclusion",
+          "type": "note",
+          "text": "Tiempo que ahorras\n9 − 5 = 4 minutos",
+          "x": 820,
+          "y": 466,
+          "w": 325,
+          "h": 102,
+          "size": 22,
+          "font": "hand",
+          "rotate": -2,
+          "fill": "#eee9ff",
+          "stroke": "#d7cefb"
+        }
+      ],
+      "compact": {
+        "h": 920,
+        "zones": [
+          [
+            772,
+            130,
+            428,
+            310,
+            -764,
+            465
+          ],
+          [
+            772,
+            440,
+            428,
+            210,
+            -430,
+            245
+          ]
+        ]
+      }
+    },
+    {
+      "label": "En código",
+      "title": "¿Qué ruta te lleva antes al café?",
+      "subtitle": "En Python, min compara los tiempos y devuelve el nombre de la ruta que tarda menos.",
+      "items": [
+        {
+          "id": "casa",
+          "type": "icon",
+          "icon": "casa",
+          "x": 51,
+          "y": 293.0,
+          "w": 106,
+          "label": "Casa",
+          "size": 23,
+          "opacity": 1
+        },
+        {
+          "id": "parque",
+          "type": "icon",
+          "icon": "parque",
+          "x": 285,
+          "y": 157.0,
+          "w": 106,
+          "label": "Parque",
+          "size": 23,
+          "opacity": 1
+        },
+        {
+          "id": "puente",
+          "type": "icon",
+          "icon": "puente",
+          "x": 285,
+          "y": 441.0,
+          "w": 106,
+          "label": "Puente",
+          "size": 23,
+          "opacity": 1
+        },
+        {
+          "id": "cafe",
+          "type": "icon",
+          "icon": "cafe",
+          "x": 517,
+          "y": 293.0,
+          "w": 106,
+          "label": "Café",
+          "size": 23,
+          "opacity": 1
+        },
+        {
+          "id": "casa-parque",
+          "type": "edge",
+          "from": "casa",
+          "to": "parque",
+          "label": "4 min",
+          "color": "#078773",
+          "width": 4.5,
+          "dash": false,
+          "bend": -76,
+          "opacity": 1,
+          "size": 19
+        },
+        {
+          "id": "parque-cafe",
+          "type": "edge",
+          "from": "parque",
+          "to": "cafe",
+          "label": "5 min",
+          "color": "#078773",
+          "width": 4.5,
+          "dash": false,
+          "bend": -76,
+          "opacity": 1,
+          "size": 19
+        },
+        {
+          "id": "casa-puente",
+          "type": "edge",
+          "from": "casa",
+          "to": "puente",
+          "label": "2 min",
+          "color": "#6244df",
+          "width": 4.5,
+          "dash": false,
+          "bend": 76,
+          "opacity": 1,
+          "size": 19
+        },
+        {
+          "id": "puente-cafe",
+          "type": "edge",
+          "from": "puente",
+          "to": "cafe",
+          "label": "3 min",
+          "color": "#6244df",
+          "width": 4.5,
+          "dash": false,
+          "bend": 76,
+          "opacity": 1,
+          "size": 19
+        },
+        {
+          "id": "funcion",
+          "type": "code",
+          "lang": "Python",
+          "x": 668,
+          "y": 176,
+          "w": 514,
+          "size": 20,
+          "lines": [
+            5
+          ],
+          "text": "tiempos = {\n    \"Parque\": 4 + 5,\n    \"Puente\": 2 + 3,\n}\nruta = min(tiempos, key=tiempos.get)\nprint(ruta)  # Puente"
+        },
+        {
+          "id": "indicador",
+          "type": "arrow",
+          "x": 735,
+          "y": 497,
+          "x2": 677,
+          "y2": 381,
+          "color": "#ec6b43",
+          "width": 3.7,
+          "bend": -68
+        },
+        {
+          "id": "explicacion",
+          "type": "text",
+          "x": 758,
+          "y": 471,
+          "text": "Para cada ruta, get devuelve\nel tiempo que compara min.",
+          "size": 21,
+          "weight": 490,
+          "color": "#252641"
+        },
+        {
+          "id": "resultado",
+          "type": "text",
+          "x": 756,
+          "y": 548,
+          "text": "Resultado  →  Puente",
+          "size": 24,
+          "weight": 660,
+          "color": "#6244df"
+        }
+      ],
+      "compact": {
+        "h": 1060,
+        "zones": [
+          [
+            0,
+            130,
+            650,
+            520,
+            42,
+            0
+          ],
+          [
+            650,
+            130,
+            550,
+            520,
+            -545,
+            459
+          ]
+        ]
+      }
+    },
+    {
+      "label": "¿Y si hay obras?",
+      "title": "¿Qué ruta te lleva antes al café?",
+      "subtitle": "El último tramo del puente pasa de 3 a 10 minutos. ¿Seguirías el mismo camino?",
+      "items": [
+        {
+          "id": "casa",
+          "type": "icon",
+          "icon": "casa",
+          "x": 58,
+          "y": 286.0,
+          "w": 120,
+          "label": "Casa",
+          "size": 23,
+          "opacity": 1
+        },
+        {
+          "id": "parque",
+          "type": "icon",
+          "icon": "parque",
+          "x": 326,
+          "y": 152.0,
+          "w": 116,
+          "label": "Parque",
+          "size": 23,
+          "opacity": 1
+        },
+        {
+          "id": "puente",
+          "type": "icon",
+          "icon": "puente",
+          "x": 326,
+          "y": 436.0,
+          "w": 116,
+          "label": "Puente",
+          "size": 23,
+          "opacity": 0.39
+        },
+        {
+          "id": "cafe",
+          "type": "icon",
+          "icon": "cafe",
+          "x": 588,
+          "y": 286.0,
+          "w": 120,
+          "label": "Café",
+          "size": 23,
+          "opacity": 1
+        },
+        {
+          "id": "casa-parque",
+          "type": "edge",
+          "from": "casa",
+          "to": "parque",
+          "label": "4 min",
+          "color": "#078773",
+          "width": 4.5,
+          "dash": false,
+          "bend": -76,
+          "opacity": 1,
+          "size": 21
+        },
+        {
+          "id": "parque-cafe",
+          "type": "edge",
+          "from": "parque",
+          "to": "cafe",
+          "label": "5 min",
+          "color": "#078773",
+          "width": 4.5,
+          "dash": false,
+          "bend": -76,
+          "opacity": 1,
+          "size": 21
+        },
+        {
+          "id": "casa-puente",
+          "type": "edge",
+          "from": "casa",
+          "to": "puente",
+          "label": "2 min",
+          "color": "#8a8fa8",
+          "width": 3.2,
+          "dash": true,
+          "bend": 76,
+          "opacity": 0.63,
+          "size": 21
+        },
+        {
+          "id": "puente-cafe",
+          "type": "edge",
+          "from": "puente",
+          "to": "cafe",
+          "label": "10 min",
+          "color": "#8a8fa8",
+          "width": 3.2,
+          "dash": true,
+          "bend": 76,
+          "opacity": 0.63,
+          "size": 21
+        },
+        {
+          "id": "separador",
+          "type": "line",
+          "x": 760,
+          "y": 175,
+          "x2": 760,
+          "y2": 565,
+          "color": "#dcddeb",
+          "width": 2,
+          "dash": true,
+          "wideOnly": true
+        },
+        {
+          "id": "marca-parque",
+          "type": "ellipse",
+          "x": 818,
+          "y": 199,
+          "w": 13,
+          "h": 13,
+          "color": "#078773",
+          "fill": "#078773",
+          "width": 1
+        },
+        {
+          "id": "titulo-parque",
+          "type": "text",
+          "x": 844,
+          "y": 190,
+          "text": "Por el parque",
+          "size": 23,
+          "weight": 630,
+          "color": "#078773"
+        },
+        {
+          "id": "suma-parque",
+          "type": "text",
+          "x": 842,
+          "y": 229,
+          "text": "4 + 5 = 9 min",
+          "size": 36,
+          "weight": 660,
+          "color": "#252641"
+        },
+        {
+          "id": "marca-puente",
+          "type": "ellipse",
+          "x": 818,
+          "y": 331,
+          "w": 13,
+          "h": 13,
+          "color": "#bec0cd",
+          "fill": "#bec0cd",
+          "width": 1
+        },
+        {
+          "id": "titulo-puente",
+          "type": "text",
+          "x": 844,
+          "y": 322,
+          "text": "Por el puente",
+          "size": 23,
+          "weight": 630,
+          "color": "#626681"
+        },
+        {
+          "id": "suma-puente",
+          "type": "text",
+          "x": 842,
+          "y": 361,
+          "text": "2 + 10 = 12 min",
+          "size": 32,
+          "weight": 660,
+          "color": "#9699af"
+        },
+        {
+          "id": "subrayado",
+          "type": "path",
+          "d": "M 842 280 Q 960 272 1091 280",
+          "color": "#078773",
+          "width": 4
+        },
+        {
+          "id": "conclusion",
+          "type": "note",
+          "text": "Ahora el parque gana\npor 3 minutos.",
+          "x": 820,
+          "y": 466,
+          "w": 325,
+          "h": 102,
+          "size": 22,
+          "font": "hand",
+          "rotate": -2,
+          "fill": "#dff6ec",
+          "stroke": "#bcebd7"
+        }
+      ],
+      "compact": {
+        "h": 920,
+        "zones": [
+          [
+            772,
+            130,
+            428,
+            310,
+            -764,
+            465
+          ],
+          [
+            772,
+            440,
+            428,
+            210,
+            -430,
+            245
+          ]
+        ]
+      }
+    }
+  ],
+  "page": 1
+}

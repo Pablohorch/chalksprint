@@ -1,0 +1,6 @@
+{
+  "$schema":"https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name":"pizarra","version":"1.0.0",
+  "description":"Explain ideas visually on a live whiteboard inside Codex or in a browser.",
+  "extensions":{"com.openai":{"interface":{"displayName":"Pizarra","shortDescription":"Live diagrams, notes and code","brandColor":"#6144D9","defaultPrompt":["Use Pizarra to explain how a cache works, one drawing at a time.","Abre la pizarra en el panel y explica cómo funciona una caché."]}}}
+}

@@ -1,0 +1,17 @@
+{
+  "name": "pizarra-tools",
+  "owner": {
+    "name": "Pablohorch"
+  },
+  "plugins": [
+    {
+      "name": "pizarra",
+      "source": "./plugins/pizarra",
+      "description": "Draw explanations in a live whiteboard using a local MCP server.",
+      "version": "1.0.0"
+    }
+  ],
+  "metadata": {
+    "description": "Local visual explanations with Pizarra"
+  }
+}

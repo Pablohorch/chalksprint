@@ -1,0 +1,248 @@
+:root {
+  --ink: #24263f;
+  --violet: #6046e7;
+  --muted: #656981;
+  font:
+    14px -apple-system,
+    BlinkMacSystemFont,
+    'Helvetica Neue',
+    Arial,
+    sans-serif;
+  color: var(--ink);
+  background: #fcfcfe;
+}
+* {
+  box-sizing: border-box;
+}
+[hidden] {
+  display: none !important;
+}
+body {
+  margin: 0;
+  overflow: hidden;
+  user-select: none;
+  -webkit-user-select: none;
+}
+main {
+  position: relative;
+  height: 100vh;
+  height: 100dvh;
+  background-image: radial-gradient(#e1e3ec 0.8px, transparent 1px);
+  background-size: 22px 22px;
+}
+#surface {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  touch-action: none;
+  overscroll-behavior: none;
+}
+#board {
+  width: 100%;
+  height: 100%;
+  display: block;
+  touch-action: none;
+}
+#surface.zoom {
+  cursor: grab;
+}
+#surface.zoom:active {
+  cursor: grabbing;
+}
+#dock {
+  position: absolute;
+  left: max(12px, env(safe-area-inset-left));
+  bottom: max(12px, env(safe-area-inset-bottom));
+}
+#toggle,
+#panel {
+  background: #fff;
+  border: 1px solid #dcdfeb;
+  box-shadow:
+    0 2px 6px #23284a0b,
+    0 6px 24px #23284a0b;
+}
+#toggle {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  color: #676980;
+  opacity: 0.76;
+  transition:
+    opacity 0.15s,
+    background 0.15s;
+}
+#toggle:is(:hover, :focus-visible, [aria-expanded='true']) {
+  color: var(--violet);
+  opacity: 1;
+  background: #f6f5ff;
+}
+#toggle::after {
+  content: '';
+  position: absolute;
+  inset: -5px;
+  border-radius: 50%;
+}
+button {
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  border-radius: 9px;
+  gap: 7px;
+  height: 35px;
+  min-width: 33px;
+  color: #43465c;
+  font: inherit;
+  -webkit-tap-highlight-color: transparent;
+}
+button svg {
+  width: 18px;
+  height: 18px;
+  pointer-events: none;
+}
+button:disabled {
+  color: #b6b9c9;
+  cursor: default;
+}
+button:hover:not(:disabled) {
+  background: #f0f0f8;
+  color: #272841;
+}
+button:focus-visible {
+  outline: 3px solid #a798ff;
+  outline-offset: 1px;
+}
+button[aria-pressed='true'],
+button[aria-expanded='true'] {
+  background: #eeebff;
+  color: var(--violet);
+}
+#panel {
+  position: absolute;
+  bottom: calc(100% + 10px);
+  left: 0;
+  padding: 9px;
+  border-radius: 16px;
+  width: min(302px, calc(100vw - 32px));
+  max-height: calc(100vh - 85px);
+  max-height: calc(100dvh - 85px);
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3px;
+}
+#steps {
+  flex: 1;
+  min-width: 0;
+  padding: 0 5px;
+}
+#counter {
+  white-space: nowrap;
+  font-size: 12px;
+  color: var(--violet);
+  font-weight: 620;
+  font-variant-numeric: tabular-nums;
+}
+#label {
+  font-size: 13px;
+  font-weight: 550;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+#label:empty {
+  display: none;
+}
+#play:not(:disabled) {
+  background: var(--violet);
+  color: white;
+}
+#play svg {
+  width: 16px;
+}
+#contents {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 3px;
+  margin: 6px 0;
+  max-height: min(42vh, 355px);
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+#contents button {
+  font-size: 13px;
+  justify-content: start;
+  text-align: left;
+  padding: 9px;
+  height: auto;
+  overflow-wrap: anywhere;
+  line-height: 1.35;
+}
+#contents b {
+  min-width: 20px;
+  color: var(--violet);
+  text-align: center;
+}
+.secondary {
+  border-top: 1px solid #e8e8f1;
+  padding-top: 7px;
+  margin-top: 8px;
+}
+#scale {
+  font-size: 13px;
+  font-weight: 550;
+  min-width: 55px;
+  font-variant-numeric: tabular-nums;
+}
+#status {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--muted);
+  font-size: 12px;
+  padding: 8px 10px 4px;
+  line-height: 1.4;
+}
+#status::before {
+  content: '';
+  display: block;
+  flex: none;
+  width: 7px;
+  height: 7px;
+  border-radius: 100%;
+  background: #c78c21;
+}
+#status.online::before {
+  background: #16a67b;
+}
+.sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}
+#subject {
+  font-weight: 620;
+  padding: 6px 9px 10px;
+  overflow-wrap: anywhere;
+  line-height: 1.3;
+}
+#subject:empty {
+  display: none;
+}
